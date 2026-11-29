@@ -10,6 +10,9 @@ For windows app config Microphones (gate, fade, gain)
   
 https://github.com/TheFireKahuna/equalizerAPO64/releases
 
+<img width="539" height="863" alt="image" src="https://github.com/user-attachments/assets/ec3c852b-f319-48fd-8fc5-610252f38529" />
+
+
 
 Что работает на любом ноутбуке с Windows 10/11 сразу
 -----------------------------------------------------
