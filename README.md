@@ -7,6 +7,9 @@ For windows app config Microphones (gate, fade, gain)
   MicMiniSettings.exe   — программа (один файл, ничего устанавливать не нужно)
   scripts\              — скрипты диагностики и измерения (см. scripts\README.md)
   README-PORTABLE.txt   — этот файл
+  
+https://github.com/TheFireKahuna/equalizerAPO64/releases
+
 
 Что работает на любом ноутбуке с Windows 10/11 сразу
 -----------------------------------------------------
