@@ -1,6 +1,7 @@
 # Настройка микрофона (MicMini Settings)
 
-![Скриншот](docs/screenshot.png)
+
+<img width="1139" height="837" alt="image" src="https://github.com/user-attachments/assets/766b5229-95e1-4960-a9bb-d8bd7acd98b5" />
 
 Маленькая портативная утилита для Windows, которая даёт нормальное управление микрофоном записи:
 программную громкость, срез низких частот, шумовой гейт, эквалайзер и аппаратный Mute — с живым
